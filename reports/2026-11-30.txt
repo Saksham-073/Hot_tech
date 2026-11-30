@@ -1,0 +1,55 @@
+github_hot_repos_monthly_2026-11-23.csv -> github_hot_repos_monthly_2026-11-30.csv
+
+Compared snapshots 7 days apart: 3432 repos in both, 168 new, 168 dropped.
+
+Fastest risers (stars/day since last snapshot):
+                           name  stars_old  stars_new  gain_per_day  growth_pct
+                  stablyai/orca   134195.0   147038.0        1834.7         9.6
+               pingdotgg/t3code    74228.0    84846.0        1516.9        14.3
+elementalsouls/Claude-BugHunter    19265.0    29818.0        1507.6        54.8
+                   BaaRai/ARTEX    17319.0    26696.0        1339.6        54.1
+                    morluto/rea   475268.0   484531.0        1323.3         1.9
+ Ebony-Vinyl/dsh-our-free-model    84927.0    91362.0         919.3         7.6
+             HKUDS/CLI-Anything    63385.0    68693.0         758.3         8.4
+   cathrynlavery/diagram-design    70798.0    76064.0         752.3         7.4
+              mattpocock/skills   331207.0   336257.0         721.4         1.5
+   mjmirza/app-store-compliance     4700.0     9644.0         706.3       105.2
+
+Stalled (lowest growth %):
+                       name  stars_old  stars_new  gain_per_day  growth_pct
+         Murea-Labs/InWorld     3932.0     2927.0        -143.6       -25.6
+             Orkas-AI/Orkas     9555.0     8124.0        -204.4       -15.0
+           HaD0Yun/CozyClay     2100.0     1866.0         -33.4       -11.1
+             Edge0-AI/Edge0    12247.0    11035.0        -173.1        -9.9
+              kuafuai/andee     6186.0     5624.0         -80.3        -9.1
+      deeplethe/solid-glass     2417.0     2199.0         -31.1        -9.0
+tigerless-labs/agent-memory     4320.0     3970.0         -50.0        -8.1
+             monid-ai/monid     6219.0     5726.0         -70.4        -7.9
+  Tencent-Hunyuan/Hy-Memory     2110.0     1951.0         -22.7        -7.5
+   tigerless-labs/cost-xray     5792.0     5376.0         -59.4        -7.2
+
+Biggest new entrants:
+                                        name  stars_new   language
+                            Marvisak/VIctory    14566.0       Rust
+               trustno1-coder/VIctory-NVIDIA    10626.0       Rust
+                          mutonby/openshorts    10112.0     Python
+                                 xcl-dev/xcl     8909.0       Rust
+                         4lwayz/portwatch-vi     7879.0 JavaScript
+HenryNdubuaku/intelligent-systems-compendium     7813.0       Cuda
+                            htrftygbyun/ftgu     4769.0 JavaScript
+                google-gemini/gemini-api-cli     4574.0         Go
+                          alesha-pro/llm.asm     4087.0   Assembly
+                            nexu-io/opengame     4056.0 TypeScript
+
+Dropped out (most stars at last sight):
+                                   name  stars_old
+                    ItsNotRexed/Leonida    24886.0
+                   horizon-rust/horizon    11849.0
+   HenryNdubuaku/maths-cs-ai-compendium     7734.0
+                           xinif-a/apds     4759.0
+                  YuKongA/ghostlock-app     3209.0
+                public-clis/twitter-cli     3033.0
+bookwjitchieni1986/blender-ai-mcp-addon     2764.0
+ digitalsamba/claude-code-video-toolkit     2718.0
+                   VexDB-THU/VexDB-Lite     2318.0
+                         kgoedecke/doop     2273.0
