@@ -1,0 +1,55 @@
+github_hot_repos_monthly_2026-11-30.csv -> github_hot_repos_monthly_2026-12-07.csv
+
+Compared snapshots 7 days apart: 3152 repos in both, 447 new, 448 dropped.
+
+Fastest risers (stars/day since last snapshot):
+                           name  stars_old  stars_new  gain_per_day  growth_pct
+                  stablyai/orca   147038.0   162866.0        2261.1        10.8
+                    morluto/rea   484531.0   492328.0        1113.9         1.6
+                   BaaRai/ARTEX    26696.0    34009.0        1044.7        27.4
+               pingdotgg/t3code    84846.0    92157.0        1044.4         8.6
+    VoltAgent/awesome-design-md   129962.0   136655.0         956.1         5.1
+                Niko1221/Strata    49449.0    55883.0         919.1        13.0
+elementalsouls/Claude-BugHunter    29818.0    36227.0         915.6        21.5
+           RinDig/icm-architect     2409.0     8407.0         856.9       249.0
+              mattpocock/skills   336257.0   341861.0         800.6         1.7
+        janestreet/agent_skills    12501.0    17548.0         721.0        40.4
+
+Stalled (lowest growth %):
+                             name  stars_old  stars_new  gain_per_day  growth_pct
+     diudiu-tech/delivery-harness     1684.0     1250.0         -62.0       -25.8
+       wang2122/sprix-sage-router     3563.0     2873.0         -98.6       -19.4
+               Murea-Labs/InWorld     2927.0     2405.0         -74.6       -17.8
+                XinaTian/MROffice     6037.0     5098.0        -134.1       -15.6
+          Player-YN/BrowserKitten     2392.0     2053.0         -48.4       -14.2
+  SonicloudTech/sonicloud_opensdk     2568.0     2275.0         -41.9       -11.4
+ adtexterry-lgtm/unigit-ecosystem     1854.0     1651.0         -29.0       -10.9
+              aipoch/open-science     5598.0     5035.0         -80.4       -10.1
+              dramaclaw/dramaclaw     7263.0     6650.0         -87.6        -8.4
+wuyoscar/Internal-Safety-Collapse     2545.0     2366.0         -25.6        -7.0
+
+Biggest new entrants:
+                                       name  stars_new   language
+                        wrong-nebula/sculta    12483.0       Rust
+  Ryze-AI-Adgent/open-seo-mcp-claude-skills    11762.0      Shell
+Ryze-AI-Adgent/marketing-engineering-skills     9265.0  None/Docs
+                              larpcity/larp     8661.0       HLSL
+                          nvdriver/nvdriver     7528.0       Rust
+   krisgfx9/Wireless-Device-Battery-Monitor     6567.0        C++
+                         microsoft/FreeHand     5343.0     Python
+       tonyzedginidze/awesome-opensource-ai     5107.0     Python
+                               mxhm11cr/WSM     4935.0        C++
+             QuiverLauncher/quiver-launcher     4862.0 TypeScript
+
+Dropped out (most stars at last sight):
+                        name  stars_old
+       debpalash/VoiceStudio   120814.0
+          hugohe3/ppt-master    81438.0
+code-yeongyu/oh-my-openagent    71230.0
+             HKUDS/DeepTutor    64520.0
+     gsd-build/get-shit-done    64108.0
+            Wei-Shaw/sub2api    46832.0
+            can1357/oh-my-pi    40219.0
+    vercel-labs/agent-skills    35227.0
+                    tobi/qmd    31741.0
+     agentskills/agentskills    27776.0
