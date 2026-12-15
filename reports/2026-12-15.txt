@@ -1,0 +1,55 @@
+github_hot_repos_monthly_2026-12-07.csv -> github_hot_repos_monthly_2026-12-15.csv
+
+Compared snapshots 8 days apart: 3339 repos in both, 261 new, 260 dropped.
+
+Fastest risers (stars/day since last snapshot):
+                   name  stars_old  stars_new  gain_per_day  growth_pct
+          stablyai/orca   162866.0   182885.0        2502.4        12.3
+     ccch1mneyyy/dsh-Go    40148.0    54133.0        1748.1        34.8
+    wrong-nebula/sculta    12483.0    26151.0        1708.5       109.5
+          Ray-lea/Argus     8099.0    19799.0        1462.5       144.5
+twobirdsfly/Hentai-Park     4180.0    14912.0        1341.5       256.7
+         Koimsurai/Arke     4610.0    13854.0        1155.5       200.5
+       pingdotgg/t3code    92157.0   100657.0        1062.5         9.2
+          larpcity/larp     8661.0    16990.0        1041.1        96.2
+ magnitudedev/magnitude    11500.0    19645.0        1018.1        70.8
+        Niko1221/Strata    55883.0    63504.0         952.6        13.6
+
+Stalled (lowest growth %):
+                       name  stars_old  stars_new  gain_per_day  growth_pct
+    opensetlabs/openset-llm     3562.0     3000.0         -70.2       -15.8
+            kividbio/kividb     2061.0     1796.0         -33.1       -12.9
+        EvoMap/AutoResearch     3124.0     2830.0         -36.8        -9.4
+         Murea-Labs/InWorld     2405.0     2198.0         -25.9        -8.6
+          arcboxlabs/arcbox     4252.0     3898.0         -44.2        -8.3
+tigerless-labs/agent-memory     4052.0     3732.0         -40.0        -7.9
+              beenuar/AiSOC     9639.0     8883.0         -94.5        -7.8
+         sapientinc/PRAXIST     5467.0     5051.0         -52.0        -7.6
+        Nimbleway/webrouter     1713.0     1590.0         -15.4        -7.2
+   Taichu-AI/ZDTaichu5.0-9B     2952.0     2746.0         -25.8        -7.0
+
+Biggest new entrants:
+                              name  stars_new   language
+             debpalash/VoiceStudio   127911.0     Python
+               openbot-hub/openbot    16950.0 TypeScript
+                      tiann/iDroid    12984.0        C++
+              horizon-rust/horizon    12878.0       Rust
+doorlessai/stickman-video-director    11774.0     Python
+     NJUAgent/Research-Starter-Kit    11016.0  None/Docs
+                   skuza-oss/vodka     9957.0       HLSL
+               coworkinc/mailflare     9163.0 TypeScript
+                   rokartur/rscode     8452.0       Rust
+            qingjian-team/qingjian     8383.0       Rust
+
+Dropped out (most stars at last sight):
+                           name  stars_old
+           nightly-labs/openbot    15035.0
+LAMDA-NeSy/Research-Starter-Kit    10845.0
+ kaomei/stickman-video-director    10366.0
+            hieunc229/mailflare     8827.0
+       fasfasfsfsafggswrgt/fasf     4774.0
+       NYLLON-SOFTWARE/SignuDoc     4145.0
+     byted-technologies/.github     3961.0
+           v0id4real/Void-Tools     3201.0
+                kunchenguid/axi     2346.0
+     changexbc/workbuddy-switch     2102.0
