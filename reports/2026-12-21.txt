@@ -1,0 +1,55 @@
+github_hot_repos_monthly_2026-12-15.csv -> github_hot_repos_monthly_2026-12-21.csv
+
+Compared snapshots 6 days apart: 3385 repos in both, 215 new, 215 dropped.
+
+Fastest risers (stars/day since last snapshot):
+                   name  stars_old  stars_new  gain_per_day  growth_pct
+          stablyai/orca   182885.0   201278.0        3065.5        10.1
+     ccch1mneyyy/dsh-Go    54133.0    68348.0        2369.2        26.3
+          Ray-lea/Argus    19799.0    30456.0        1776.2        53.8
+    wrong-nebula/sculta    26151.0    34887.0        1456.0        33.4
+         Koimsurai/Arke    13854.0    22408.0        1425.7        61.7
+twobirdsfly/Hentai-Park    14912.0    23055.0        1357.2        54.6
+  LewisOrton/tailremote     5001.0    12758.0        1292.8       155.1
+ heygen-com/hyperframes   104131.0   111388.0        1209.5         7.0
+      mattpocock/skills   347189.0   354350.0        1193.5         2.1
+  gelenmedya/rustyfiles    10508.0    17470.0        1160.3        66.3
+
+Stalled (lowest growth %):
+                       name  stars_old  stars_new  gain_per_day  growth_pct
+ wang2122/sprix-sage-router     2744.0     1705.0        -173.2       -37.9
+    opensetlabs/openset-llm     3000.0     1951.0        -174.8       -35.0
+   Taichu-AI/ZDTaichu5.0-9B     2746.0     1991.0        -125.8       -27.5
+         Murea-Labs/InWorld     2198.0     1610.0         -98.0       -26.8
+          arcboxlabs/arcbox     3898.0     3100.0        -133.0       -20.5
+tigerless-labs/agent-memory     3732.0     2984.0        -124.7       -20.0
+         sapientinc/PRAXIST     5051.0     4044.0        -167.8       -19.9
+        aipoch/open-science     4975.0     4082.0        -148.8       -17.9
+      Alpha-Dojo/DojoAgents     3634.0     2991.0        -107.2       -17.7
+   tigerless-labs/cost-xray     5096.0     4242.0        -142.3       -16.8
+
+Biggest new entrants:
+                          name  stars_new   language
+KnowifyLab/Understand-Anything    97253.0 TypeScript
+      walidboulanouar/freefall    37768.0     Python
+             anthropics/rattle    28248.0       Rust
+                the-shop/mitnc    18106.0  None/Docs
+          zenstory-ai/oh-story     9624.0 JavaScript
+        jonathanmuller/NoModem     8782.0          C
+               PopostAI/popost     7831.0 TypeScript
+            ZSeven-W/op-studio     7793.0       Rust
+        The-Rustceeans/WinRust     7529.0       Rust
+             saadkamal/opensky     6902.0 JavaScript
+
+Dropped out (most stars at last sight):
+                             name  stars_old
+    Egonex-AI/Understand-Anything    96416.0
+                    larpcity/larp    16990.0
+                      Yu9191/wloc    11026.0
+  zenstory-ai/oh-story-claudecode     9428.0
+              ZSeven-W/openpencil     7616.0
+                    Lemxy/WinRust     5123.0
+            inkeep/open-knowledge     5005.0
+          chaseai-yt/claudex-loop     3747.0
+               paipiange/nvzhuang     3259.0
+facebookincubator/muse-gadget-sdk     3215.0
