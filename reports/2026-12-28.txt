@@ -1,0 +1,55 @@
+github_hot_repos_monthly_2026-12-21.csv -> github_hot_repos_monthly_2026-12-28.csv
+
+Compared snapshots 7 days apart: 3427 repos in both, 173 new, 173 dropped.
+
+Fastest risers (stars/day since last snapshot):
+                    name  stars_old  stars_new  gain_per_day  growth_pct
+           stablyai/orca   201278.0   219392.0        2587.7         9.0
+         anomalyco/blood     2766.0    18850.0        2297.7       581.5
+      ccch1mneyyy/dsh-Go    68348.0    83016.0        2095.4        21.5
+           Ray-lea/Argus    30456.0    41323.0        1552.4        35.7
+             NVIDIA/NOCA     5027.0    13920.0        1270.4       176.9
+walidboulanouar/freefall    37768.0    46041.0        1181.9        21.9
+        pingdotgg/t3code   107266.0   115100.0        1119.1         7.3
+   gelenmedya/rustyfiles    17470.0    25153.0        1097.6        44.0
+          the-shop/mitnc    18106.0    25764.0        1094.0        42.3
+            BaaRai/ARTEX    48348.0    55989.0        1091.6        15.8
+
+Stalled (lowest growth %):
+                                 name  stars_old  stars_new  gain_per_day  growth_pct
+     arkanapatrick/AI-Waifu-Generator     1438.0      949.0         -69.9       -34.0
+erlansandi76/AI-Futa-Manhwa-Generator     1439.0      950.0         -69.9       -34.0
+           wang2122/sprix-sage-router     1705.0     1364.0         -48.7       -20.0
+             Taichu-AI/ZDTaichu5.0-9B     1991.0     1611.0         -54.3       -19.1
+                Alpha-Dojo/DojoAgents     2991.0     2457.0         -76.3       -17.9
+                    arcboxlabs/arcbox     3100.0     2589.0         -73.0       -16.5
+                       Orkas-AI/Orkas     6458.0     5512.0        -135.1       -14.6
+                        kuafuai/andee     4319.0     3733.0         -83.7       -13.6
+                  EvoMap/AutoResearch     2470.0     2176.0         -42.0       -11.9
+                   sapientinc/PRAXIST     4044.0     3650.0         -56.3        -9.7
+
+Biggest new entrants:
+                           name  stars_new   language
+                HuhDept/WinRust    18838.0       Rust
+                fursonek/smooth    10192.0       Rust
+          TeamBitChord/BitChord     9383.0     Kotlin
+                    yetone/alma     7584.0         Go
+               grapedjuice/aeri     6893.0       Rust
+                   21ar/open-ui     5889.0     Python
+            anomalyco/bloodshot     5390.0          C
+cloudspannerecosystem/spannercg     4105.0 TypeScript
+  context-dot-dev/blood-browser     3969.0 JavaScript
+      uumit-ai/dsh-uumit-remote     3569.0 JavaScript
+
+Dropped out (most stars at last sight):
+                     name  stars_old
+          skuza-oss/vodka    16791.0
+  kushagrasinghx/BitChord     9011.0
+   The-Rustceeans/WinRust     7529.0
+       grapedjuice/ytm-rs     5706.0
+collabs-inc/collab-public     3090.0
+          anandprtp/Antra     2647.0
+     confeden/Antigravity     2428.0
+   tanbiralam/claude-code     2413.0
+   phronesis-io/eigenflux     2394.0
+            gridex/gridex     2011.0
